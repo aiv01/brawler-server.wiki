@@ -12,7 +12,6 @@
 * Other 7 bits: command
 
 ##Payload  
-
 ### JOIN (command 0)
 Json Payload:  
 * Json deserialized from class JoinHandlerJson: https://github.com/aiv01/brawler-server/blob/master/Brawler-server/Server/JoinHandler.cs
