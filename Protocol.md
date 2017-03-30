@@ -11,7 +11,7 @@
 * Most Significant Bit: 1 if reliable, otherwise 0; 
 * Other 7 bits: command
 
-##Payload
+##Payload  
 
 ### JOIN (command 0)
 Json Payload:  
